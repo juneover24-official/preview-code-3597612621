@@ -1,7 +1,7 @@
 {
   "qq_number": "3597612621",
   "group_number": "908960091",
-  "updated_at": "2026-12-09T13:48:31+00:00",
+  "updated_at": "2026-12-09T13:48:41+00:00",
   "skins": [
     {
       "name": "乐妍贴纸底包1",
@@ -371,12 +371,6 @@
       "file_id": "c44f25f1f1604d93e78f9c3babd98af3"
     },
     {
-      "name": "会专93",
-      "file": "会专93.sgb-wallpaper",
-      "thumb": "会专93.sgb-wallpaper_py_26_light_thumb.png",
-      "full": "会专93.sgb-wallpaper_py_26_light_thumb.png"
-    },
-    {
       "name": "猫妮会专94",
       "file": "猫妮会专94n_iOS27.bdi",
       "thumb": "猫妮会专94n_iOS27.bdi_py_26_light_thumb.png",
@@ -394,6 +388,13 @@
       "thumb": "会专94.sgb_py_26_light_thumb.png",
       "full": "会专94.sgb_py_26_light_thumb.png",
       "file_id": "d98f58660842f059f03a569d2fb7479a"
+    },
+    {
+      "name": "会专93",
+      "file": "会专93.sgb-wallpaper",
+      "thumb": "会专93.sgb-wallpaper_py_26_light_thumb.png",
+      "full": "会专93.sgb-wallpaper_py_26_light_thumb.png",
+      "file_id": "c88182c5bcdcb84538db3df4c7996374"
     }
   ]
 }
