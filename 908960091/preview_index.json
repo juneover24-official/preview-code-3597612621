@@ -1,7 +1,7 @@
 {
   "qq_number": "3597612621",
   "group_number": "908960091",
-  "updated_at": "2026-11-25T13:59:17+00:00",
+  "updated_at": "2026-12-09T13:48:31+00:00",
   "skins": [
     {
       "name": "乐妍贴纸底包1",
@@ -387,6 +387,13 @@
       "file": "猫妮会专941.bds",
       "thumb": "猫妮会专941.bds_py_26_light_thumb.png",
       "full": "猫妮会专941.bds_py_26_light_thumb.png"
+    },
+    {
+      "name": "会专94",
+      "file": "会专94.sgb",
+      "thumb": "会专94.sgb_py_26_light_thumb.png",
+      "full": "会专94.sgb_py_26_light_thumb.png",
+      "file_id": "d98f58660842f059f03a569d2fb7479a"
     }
   ]
 }
