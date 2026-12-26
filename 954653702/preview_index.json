@@ -1,7 +1,7 @@
 {
   "qq_number": "3597612621",
   "group_number": "954653702",
-  "updated_at": "2026-11-04T15:17:16+00:00",
+  "updated_at": "2026-12-26T13:34:01+00:00",
   "skins": [
     {
       "name": "乐妍贴纸底包1",
@@ -173,6 +173,13 @@
       "thumb": "猫妮期补偿11.bds_py_26_light_thumb.png",
       "full": "猫妮期补偿11.bds_py_26_light_thumb.png",
       "file_id": "44d98bb6ae9c24f1bc1432aeb77fa3f5"
+    },
+    {
+      "name": "猫妮补偿2",
+      "file": "猫妮补偿2.bdi",
+      "thumb": "猫妮补偿2.bdi_py_26_light_thumb.png",
+      "full": "猫妮补偿2.bdi_py_26_light_thumb.png",
+      "file_id": "950b7633533b105fd3fc5e0ce22d9a2a"
     }
   ]
 }
